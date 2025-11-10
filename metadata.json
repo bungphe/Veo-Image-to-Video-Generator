@@ -1,0 +1,5 @@
+{
+  "name": "Veo Video Generator",
+  "description": "An application to generate a short video from an uploaded image and a text prompt using the Gemini Veo API.",
+  "requestFramePermissions": []
+}
